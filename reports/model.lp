@@ -1,0 +1,179 @@
+\* Supply_Chain_Cost_Minimization *\
+Minimize
+OBJ: 0.124 Route_('PLANT01',_'PORT09') + 0.4116 Route_('PLANT02',_'PORT09')
+ + 0.1816 Route_('PLANT03',_'PORT09') + 0.1352 Route_('PLANT04',_'PORT09')
+ + 0.2756 Route_('PLANT05',_'PORT09') + 0.2756 Route_('PLANT06',_'PORT09')
+ + 0.124 Route_('PLANT07',_'PORT09') + 0.1816 Route_('PLANT08',_'PORT09')
+ + 0.1816 Route_('PLANT09',_'PORT09') + 0.124 Route_('PLANT10',_'PORT09')
+ + 0.1816 Route_('PLANT11',_'PORT09') + 0.1816 Route_('PLANT12',_'PORT09')
+ + 0.1816 Route_('PLANT13',_'PORT09') + 0.1972 Route_('PLANT14',_'PORT09')
+ + 0.1476 Route_('PLANT15',_'PORT09') + 13.2784 Route_('PLANT16',_'PORT09')
+ + 0.118030526112 Route_('PLANT17',_'PORT09')
+ + 0.2028 Route_('PLANT18',_'PORT09') + 0.1816 Route_('PLANT19',_'PORT09')
+Subject To
+Demand_Fulfillment_PORT09: Route_('PLANT01',_'PORT09')
+ + Route_('PLANT02',_'PORT09') + Route_('PLANT03',_'PORT09')
+ + Route_('PLANT04',_'PORT09') + Route_('PLANT05',_'PORT09')
+ + Route_('PLANT06',_'PORT09') + Route_('PLANT07',_'PORT09')
+ + Route_('PLANT08',_'PORT09') + Route_('PLANT09',_'PORT09')
+ + Route_('PLANT10',_'PORT09') + Route_('PLANT11',_'PORT09')
+ + Route_('PLANT12',_'PORT09') + Route_('PLANT13',_'PORT09')
+ + Route_('PLANT14',_'PORT09') + Route_('PLANT15',_'PORT09')
+ + Route_('PLANT16',_'PORT09') + Route_('PLANT17',_'PORT09')
+ + Route_('PLANT18',_'PORT09') + Route_('PLANT19',_'PORT09') = 29513315
+MOQ_Max_PLANT01_PORT09: Route_('PLANT01',_'PORT09')
+ - 100000000 Use_Route_('PLANT01',_'PORT09') <= 0
+MOQ_Max_PLANT02_PORT09: Route_('PLANT02',_'PORT09')
+ - 100000000 Use_Route_('PLANT02',_'PORT09') <= 0
+MOQ_Max_PLANT03_PORT09: Route_('PLANT03',_'PORT09')
+ - 100000000 Use_Route_('PLANT03',_'PORT09') <= 0
+MOQ_Max_PLANT04_PORT09: Route_('PLANT04',_'PORT09')
+ - 100000000 Use_Route_('PLANT04',_'PORT09') <= 0
+MOQ_Max_PLANT05_PORT09: Route_('PLANT05',_'PORT09')
+ - 100000000 Use_Route_('PLANT05',_'PORT09') <= 0
+MOQ_Max_PLANT06_PORT09: Route_('PLANT06',_'PORT09')
+ - 100000000 Use_Route_('PLANT06',_'PORT09') <= 0
+MOQ_Max_PLANT07_PORT09: Route_('PLANT07',_'PORT09')
+ - 100000000 Use_Route_('PLANT07',_'PORT09') <= 0
+MOQ_Max_PLANT08_PORT09: Route_('PLANT08',_'PORT09')
+ - 100000000 Use_Route_('PLANT08',_'PORT09') <= 0
+MOQ_Max_PLANT09_PORT09: Route_('PLANT09',_'PORT09')
+ - 100000000 Use_Route_('PLANT09',_'PORT09') <= 0
+MOQ_Max_PLANT10_PORT09: Route_('PLANT10',_'PORT09')
+ - 100000000 Use_Route_('PLANT10',_'PORT09') <= 0
+MOQ_Max_PLANT11_PORT09: Route_('PLANT11',_'PORT09')
+ - 100000000 Use_Route_('PLANT11',_'PORT09') <= 0
+MOQ_Max_PLANT12_PORT09: Route_('PLANT12',_'PORT09')
+ - 100000000 Use_Route_('PLANT12',_'PORT09') <= 0
+MOQ_Max_PLANT13_PORT09: Route_('PLANT13',_'PORT09')
+ - 100000000 Use_Route_('PLANT13',_'PORT09') <= 0
+MOQ_Max_PLANT14_PORT09: Route_('PLANT14',_'PORT09')
+ - 100000000 Use_Route_('PLANT14',_'PORT09') <= 0
+MOQ_Max_PLANT15_PORT09: Route_('PLANT15',_'PORT09')
+ - 100000000 Use_Route_('PLANT15',_'PORT09') <= 0
+MOQ_Max_PLANT16_PORT09: Route_('PLANT16',_'PORT09')
+ - 100000000 Use_Route_('PLANT16',_'PORT09') <= 0
+MOQ_Max_PLANT17_PORT09: Route_('PLANT17',_'PORT09')
+ - 100000000 Use_Route_('PLANT17',_'PORT09') <= 0
+MOQ_Max_PLANT18_PORT09: Route_('PLANT18',_'PORT09')
+ - 100000000 Use_Route_('PLANT18',_'PORT09') <= 0
+MOQ_Max_PLANT19_PORT09: Route_('PLANT19',_'PORT09')
+ - 100000000 Use_Route_('PLANT19',_'PORT09') <= 0
+MOQ_Min_PLANT01_PORT09: Route_('PLANT01',_'PORT09')
+ - 33 Use_Route_('PLANT01',_'PORT09') >= 0
+MOQ_Min_PLANT02_PORT09: Route_('PLANT02',_'PORT09')
+ - 33 Use_Route_('PLANT02',_'PORT09') >= 0
+MOQ_Min_PLANT03_PORT09: Route_('PLANT03',_'PORT09')
+ - 33 Use_Route_('PLANT03',_'PORT09') >= 0
+MOQ_Min_PLANT04_PORT09: Route_('PLANT04',_'PORT09')
+ - 33 Use_Route_('PLANT04',_'PORT09') >= 0
+MOQ_Min_PLANT05_PORT09: Route_('PLANT05',_'PORT09')
+ - 33 Use_Route_('PLANT05',_'PORT09') >= 0
+MOQ_Min_PLANT06_PORT09: Route_('PLANT06',_'PORT09')
+ - 33 Use_Route_('PLANT06',_'PORT09') >= 0
+MOQ_Min_PLANT07_PORT09: Route_('PLANT07',_'PORT09')
+ - 33 Use_Route_('PLANT07',_'PORT09') >= 0
+MOQ_Min_PLANT08_PORT09: Route_('PLANT08',_'PORT09')
+ - 33 Use_Route_('PLANT08',_'PORT09') >= 0
+MOQ_Min_PLANT09_PORT09: Route_('PLANT09',_'PORT09')
+ - 33 Use_Route_('PLANT09',_'PORT09') >= 0
+MOQ_Min_PLANT10_PORT09: Route_('PLANT10',_'PORT09')
+ - 33 Use_Route_('PLANT10',_'PORT09') >= 0
+MOQ_Min_PLANT11_PORT09: Route_('PLANT11',_'PORT09')
+ - 33 Use_Route_('PLANT11',_'PORT09') >= 0
+MOQ_Min_PLANT12_PORT09: Route_('PLANT12',_'PORT09')
+ - 33 Use_Route_('PLANT12',_'PORT09') >= 0
+MOQ_Min_PLANT13_PORT09: Route_('PLANT13',_'PORT09')
+ - 33 Use_Route_('PLANT13',_'PORT09') >= 0
+MOQ_Min_PLANT14_PORT09: Route_('PLANT14',_'PORT09')
+ - 33 Use_Route_('PLANT14',_'PORT09') >= 0
+MOQ_Min_PLANT15_PORT09: Route_('PLANT15',_'PORT09')
+ - 33 Use_Route_('PLANT15',_'PORT09') >= 0
+MOQ_Min_PLANT16_PORT09: Route_('PLANT16',_'PORT09')
+ - 33 Use_Route_('PLANT16',_'PORT09') >= 0
+MOQ_Min_PLANT17_PORT09: Route_('PLANT17',_'PORT09')
+ - 33 Use_Route_('PLANT17',_'PORT09') >= 0
+MOQ_Min_PLANT18_PORT09: Route_('PLANT18',_'PORT09')
+ - 33 Use_Route_('PLANT18',_'PORT09') >= 0
+MOQ_Min_PLANT19_PORT09: Route_('PLANT19',_'PORT09')
+ - 33 Use_Route_('PLANT19',_'PORT09') >= 0
+Supply_Limit_PLANT01: Route_('PLANT01',_'PORT09') <= 50000000
+Supply_Limit_PLANT02: Route_('PLANT02',_'PORT09') <= 50000000
+Supply_Limit_PLANT03: Route_('PLANT03',_'PORT09') <= 50000000
+Supply_Limit_PLANT04: Route_('PLANT04',_'PORT09') <= 50000000
+Supply_Limit_PLANT05: Route_('PLANT05',_'PORT09') <= 50000000
+Supply_Limit_PLANT06: Route_('PLANT06',_'PORT09') <= 50000000
+Supply_Limit_PLANT07: Route_('PLANT07',_'PORT09') <= 50000000
+Supply_Limit_PLANT08: Route_('PLANT08',_'PORT09') <= 50000000
+Supply_Limit_PLANT09: Route_('PLANT09',_'PORT09') <= 50000000
+Supply_Limit_PLANT10: Route_('PLANT10',_'PORT09') <= 50000000
+Supply_Limit_PLANT11: Route_('PLANT11',_'PORT09') <= 50000000
+Supply_Limit_PLANT12: Route_('PLANT12',_'PORT09') <= 50000000
+Supply_Limit_PLANT13: Route_('PLANT13',_'PORT09') <= 50000000
+Supply_Limit_PLANT14: Route_('PLANT14',_'PORT09') <= 50000000
+Supply_Limit_PLANT15: Route_('PLANT15',_'PORT09') <= 50000000
+Supply_Limit_PLANT16: Route_('PLANT16',_'PORT09') <= 50000000
+Supply_Limit_PLANT17: Route_('PLANT17',_'PORT09') <= 50000000
+Supply_Limit_PLANT18: Route_('PLANT18',_'PORT09') <= 50000000
+Supply_Limit_PLANT19: Route_('PLANT19',_'PORT09') <= 50000000
+Bounds
+ 0 <= Route_('PLANT01',_'PORT09')
+ 0 <= Route_('PLANT02',_'PORT09')
+ 0 <= Route_('PLANT03',_'PORT09')
+ 0 <= Route_('PLANT04',_'PORT09')
+ 0 <= Route_('PLANT05',_'PORT09')
+ 0 <= Route_('PLANT06',_'PORT09')
+ 0 <= Route_('PLANT07',_'PORT09')
+ 0 <= Route_('PLANT08',_'PORT09')
+ 0 <= Route_('PLANT09',_'PORT09')
+ 0 <= Route_('PLANT10',_'PORT09')
+ 0 <= Route_('PLANT11',_'PORT09')
+ 0 <= Route_('PLANT12',_'PORT09')
+ 0 <= Route_('PLANT13',_'PORT09')
+ 0 <= Route_('PLANT14',_'PORT09')
+ 0 <= Route_('PLANT15',_'PORT09')
+ 0 <= Route_('PLANT16',_'PORT09')
+ 0 <= Route_('PLANT17',_'PORT09')
+ 0 <= Route_('PLANT18',_'PORT09')
+ 0 <= Route_('PLANT19',_'PORT09')
+Generals
+Route_('PLANT01',_'PORT09')
+Route_('PLANT02',_'PORT09')
+Route_('PLANT03',_'PORT09')
+Route_('PLANT04',_'PORT09')
+Route_('PLANT05',_'PORT09')
+Route_('PLANT06',_'PORT09')
+Route_('PLANT07',_'PORT09')
+Route_('PLANT08',_'PORT09')
+Route_('PLANT09',_'PORT09')
+Route_('PLANT10',_'PORT09')
+Route_('PLANT11',_'PORT09')
+Route_('PLANT12',_'PORT09')
+Route_('PLANT13',_'PORT09')
+Route_('PLANT14',_'PORT09')
+Route_('PLANT15',_'PORT09')
+Route_('PLANT16',_'PORT09')
+Route_('PLANT17',_'PORT09')
+Route_('PLANT18',_'PORT09')
+Route_('PLANT19',_'PORT09')
+Binaries
+Use_Route_('PLANT01',_'PORT09')
+Use_Route_('PLANT02',_'PORT09')
+Use_Route_('PLANT03',_'PORT09')
+Use_Route_('PLANT04',_'PORT09')
+Use_Route_('PLANT05',_'PORT09')
+Use_Route_('PLANT06',_'PORT09')
+Use_Route_('PLANT07',_'PORT09')
+Use_Route_('PLANT08',_'PORT09')
+Use_Route_('PLANT09',_'PORT09')
+Use_Route_('PLANT10',_'PORT09')
+Use_Route_('PLANT11',_'PORT09')
+Use_Route_('PLANT12',_'PORT09')
+Use_Route_('PLANT13',_'PORT09')
+Use_Route_('PLANT14',_'PORT09')
+Use_Route_('PLANT15',_'PORT09')
+Use_Route_('PLANT16',_'PORT09')
+Use_Route_('PLANT17',_'PORT09')
+Use_Route_('PLANT18',_'PORT09')
+Use_Route_('PLANT19',_'PORT09')
+End
